@@ -15,7 +15,7 @@ composable-preview-scanner = "0.9.1"
 ksp = "2.3.14"
 # The Hilt Gradle plugin requires AGP 9 since 2.59. The plugin, runtime, compiler
 # and testing artifacts share this one version: they must always match.
-hilt = "2.60.1"
+hilt = "2.61"
 # Room 2.8 (androidx.room). Room 3 is a new artifact group (androidx.room3) with a new
 # package and API, so moving to it is a separate migration, not a version bump.
 room = "2.8.5"
