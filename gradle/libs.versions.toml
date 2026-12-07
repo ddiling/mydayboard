@@ -4,7 +4,7 @@ agp = "9.5.1"
 # AGP 9 compiles Kotlin itself ("built-in Kotlin"). This version is still the
 # one that is used: the root build declares the Kotlin plugin with `apply false`,
 # which puts this KGP on the build classpath and overrides AGP's bundled one.
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 detekt = "2.0.0-alpha.6"
 spotless = "8.11.0"
 ktlint = "1.8.0"
@@ -12,7 +12,7 @@ kover = "0.9.11"
 roborazzi = "1.79.0"
 composable-preview-scanner = "0.9.1"
 # KSP 2.x is versioned independently of Kotlin and supports AGP 9 built-in Kotlin.
-ksp = "2.3.14"
+ksp = "2.3.15"
 # The Hilt Gradle plugin requires AGP 9 since 2.59. The plugin, runtime, compiler
 # and testing artifacts share this one version: they must always match.
 hilt = "2.60.1"
